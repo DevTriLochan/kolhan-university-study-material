@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kolhan-university.devtrilochan.in/sitemap.xml
